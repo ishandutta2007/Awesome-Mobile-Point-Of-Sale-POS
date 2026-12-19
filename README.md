@@ -42,7 +42,7 @@ The **global mobile POS market** is estimated at **$35–45 billion** (2024) and
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Language | Description |
+| Project | ⭐ GitHub_Stars | Language | Description |
 |---------|---------|----------|-------------|
 | **[TailPOS](https://github.com/bailabs/tailpos)** | <a href="https://github.com/bailabs/tailpos/stargazers"><img src="https://img.shields.io/github/stars/bailabs/tailpos?style=social&color=white" alt="Stars"></a> | React Native / JavaScript | Offline-first mobile POS for ERPNext with Bluetooth receipt printing, barcode scanning, and two-way sync. |
 | **[flutter-pos-system](https://github.com/evan361425/flutter-pos-system)** | <a href="https://github.com/evan361425/flutter-pos-system/stargazers"><img src="https://img.shields.io/github/stars/evan361425/flutter-pos-system?style=social&color=white" alt="Stars"></a> | Flutter / Dart | Offline-first Flutter POS for small restaurants/cafes with ingredient inventory, analytics charts, and Bluetooth thermal printing. |
@@ -56,7 +56,7 @@ The **global mobile POS market** is estimated at **$35–45 billion** (2024) and
 | **[react-native-mobile-pos](https://github.com/empiretylh/react-native-mobile-pos)** | <a href="https://github.com/empiretylh/react-native-mobile-pos/stargazers"><img src="https://img.shields.io/github/stars/empiretylh/react-native-mobile-pos?style=social&color=white" alt="Stars"></a> | React Native / JavaScript | Starter React Native iOS/Android mobile POS template with cart, checkout, and basic product management. |
 | **[POSSystem](https://github.com/Ahmedsayed0895/POSSystem)** | <a href="https://github.com/Ahmedsayed0895/POSSystem/stargazers"><img src="https://img.shields.io/github/stars/Ahmedsayed0895/POSSystem?style=social&color=white" alt="Stars"></a> | Kotlin Multiplatform | Offline-first cross-platform POS with Kotlin Multiplatform, Compose Multiplatform, SQLDelight targeting Android, iOS, desktop. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Data fetched via GitHub API (Dec 2026).
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Data fetched via GitHub API (Dec 2026).
 
 ---
 
@@ -86,7 +86,7 @@ Combine **Flutter** or **Expo (React Native)** with:
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: Name, link, 1–2 sentence description, SaaS vs open-source, pricing/free-tier (for SaaS), stars (for OSS).
+3. **Include**: Name, link, 1–2 sentence description, SaaS vs open-source, pricing/free-tier (for SaaS), GitHub_Stars (for OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
