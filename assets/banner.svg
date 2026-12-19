@@ -1,0 +1,178 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for moving elements -->
+    <linearGradient id="pulseGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3" />
+    </linearGradient>
+    
+    <!-- Radial gradient for glow effects -->
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.4" />
+      <stop offset="70%" style="stop-color:#a371f7;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Animation definitions -->
+    <animate id="floatAnim1" attributeName="cy" values="150;130;150;170;150" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="floatAnim2" attributeName="cx" values="200;220;200;180;200" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="floatAnim3" attributeName="cy" values="150;160;150;140;150" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="floatAnim4" attributeName="cx" values="1000;1020;1000;980;1000" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="pulseAnim" attributeName="r" values="30;50;30" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    <animate id="pulseAnim2" attributeName="r" values="20;40;20" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    <animate id="rotateAnim" attributeName="transform" values="rotate(0 600 150);rotate(360 600 150)" dur="30s" repeatCount="indefinite"/>
+    <animate id="opacityPulse1" attributeName="opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    <animate id="opacityPulse2" attributeName="opacity" values="0.15;0.25;0.15" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    <animate id="opacityPulse3" attributeName="opacity" values="0.05;0.2;0.05" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
+    <animate id="waveAnim1" attributeName="d" values="M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,180 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="waveAnim2" attributeName="d" values="M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,180 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="particleFloat1" attributeName="cy" values="80;60;80;100;80" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="particleFloat2" attributeName="cy" values="220;200;220;240;220" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="particleFloat3" attributeName="cx" values="150;170;150;130;150" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate id="particleFloat4" attributeName="cx" values="1050;1070;1050;1030;1050" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  
+  <!-- Animated background waves -->
+  <path fill="url(#pulseGradient)" opacity="0.15">
+    <animate href="#waveAnim1" />
+  </path>
+  <path fill="url(#pulseGradient)" opacity="0.1">
+    <animate href="#waveAnim2" />
+  </path>
+  
+  <!-- Floating orbs with glow -->
+  <circle cx="200" cy="150" r="80" fill="url(#glowGradient)" filter="url(#blur)">
+    <animate href="#floatAnim1" />
+    <animate href="#floatAnim2" />
+  </circle>
+  <circle cx="1000" cy="150" r="100" fill="url(#glowGradient)" filter="url(#blur)">
+    <animate href="#floatAnim3" />
+    <animate href="#floatAnim4" />
+  </circle>
+  <circle cx="600" cy="150" r="30" fill="url(#glowGradient)">
+    <animate href="#pulseAnim" />
+  </circle>
+  <circle cx="600" cy="150" r="20" fill="url(#glowGradient)">
+    <animate href="#pulseAnim2" />
+  </circle>
+  
+  <!-- Rotating accent ring -->
+  <g transform="translate(600,150)">
+    <circle cx="0" cy="0" r="120" fill="none" stroke="url(#pulseGradient)" stroke-width="1" stroke-dasharray="10,20" opacity="0.3">
+      <animate href="#rotateAnim" />
+    </circle>
+    <circle cx="0" cy="0" r="160" fill="none" stroke="url(#pulseGradient)" stroke-width="0.5" stroke-dasharray="5,15" opacity="0.2">
+      <animate attributeName="transform" values="rotate(0);rotate(-360)" dur="40s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Floating particles -->
+  <circle cx="150" cy="80" r="3" fill="#58a6ff" opacity="0.6">
+    <animate href="#particleFloat1" />
+    <animate href="#particleFloat3" />
+  </circle>
+  <circle cx="1050" cy="220" r="2" fill="#a371f7" opacity="0.5">
+    <animate href="#particleFloat2" />
+    <animate href="#particleFloat4" />
+  </circle>
+  <circle cx="300" cy="60" r="2" fill="#f78166" opacity="0.4">
+    <animate attributeName="cy" values="60;40;60;80;60" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="300;320;300;280;300" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </circle>
+  <circle cx="900" cy="240" r="3" fill="#58a6ff" opacity="0.5">
+    <animate attributeName="cy" values="240;260;240;220;240" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="900;880;900;920;900" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </circle>
+  <circle cx="450" cy="30" r="2" fill="#a371f7" opacity="0.3">
+    <animate attributeName="cy" values="30;10;30;50;30" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </circle>
+  <circle cx="750" cy="270" r="2" fill="#f78166" opacity="0.4">
+    <animate attributeName="cy" values="270;290;270;250;270" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+  </circle>
+  
+  <!-- Subtle animated lines connecting -->
+  <line x1="200" y1="150" x2="600" y2="150" stroke="url(#pulseGradient)" stroke-width="1" stroke-dasharray="15,10" opacity="0.2">
+    <animate attributeName="stroke-dashoffset" values="0;50" dur="5s" repeatCount="indefinite"/>
+  </line>
+  <line x1="600" y1="150" x2="1000" y2="150" stroke="url(#pulseGradient)" stroke-width="1" stroke-dasharray="15,10" opacity="0.2">
+    <animate attributeName="stroke-dashoffset" values="0;-50" dur="5s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Foreground content - Title and Subtitle (always on top) -->
+  <g style="pointer-events: none;">
+    <!-- Title -->
+    <text x="600" y="135" 
+          font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="52" 
+          font-weight="800" 
+          text-anchor="middle" 
+          fill="url(#titleGradient)"
+          dominant-baseline="middle"
+          letter-spacing="0.5px"
+          style="text-shadow: 0 4px 24px rgba(88, 166, 255, 0.4), 0 0 40px rgba(163, 113, 247, 0.3);">
+      Awesome Mobile POS
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="190" 
+          font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" 
+          font-size="20" 
+          font-weight="400" 
+          text-anchor="middle" 
+          fill="url(#subtitleGradient)"
+          dominant-baseline="middle"
+          letter-spacing="0.3px"
+          style="text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);">
+      Curated Mobile Point-of-Sale Ecosystem  •  SaaS &amp; Open Source  •  Offline-First &amp; Hardware-Independent
+    </text>
+    
+    <!-- Decorative separator line -->
+    <line x1="400" y1="225" x2="800" y2="225" stroke="url(#titleGradient)" stroke-width="2" opacity="0.6">
+      <animate attributeName="x1" values="400;380;400;420;400" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+      <animate attributeName="x2" values="800;820;800;780;800" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    </line>
+    
+    <!-- Small indicator dots -->
+    <circle cx="580" cy="225" r="3" fill="#58a6ff" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="225" r="3" fill="#a371f7" opacity="0.8">
+      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Filter definitions (placed at end for reference) -->
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="40"/>
+  </filter>
+</svg>
