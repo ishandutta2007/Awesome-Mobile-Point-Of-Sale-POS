@@ -1,4 +1,4 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs>
     <!-- Gradient for background -->
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -34,23 +34,10 @@
       <stop offset="100%" style="stop-color:#0d1117;stop-opacity:0" />
     </radialGradient>
     
-    <!-- Animation definitions -->
-    <animate id="floatAnim1" attributeName="cy" values="150;130;150;170;150" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="floatAnim2" attributeName="cx" values="200;220;200;180;200" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="floatAnim3" attributeName="cy" values="150;160;150;140;150" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="floatAnim4" attributeName="cx" values="1000;1020;1000;980;1000" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="pulseAnim" attributeName="r" values="30;50;30" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
-    <animate id="pulseAnim2" attributeName="r" values="20;40;20" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
-    <animate id="rotateAnim" attributeName="transform" values="rotate(0 600 150);rotate(360 600 150)" dur="30s" repeatCount="indefinite"/>
-    <animate id="opacityPulse1" attributeName="opacity" values="0.1;0.3;0.1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
-    <animate id="opacityPulse2" attributeName="opacity" values="0.15;0.25;0.15" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
-    <animate id="opacityPulse3" attributeName="opacity" values="0.05;0.2;0.05" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
-    <animate id="waveAnim1" attributeName="d" values="M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,180 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="waveAnim2" attributeName="d" values="M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,180 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="particleFloat1" attributeName="cy" values="80;60;80;100;80" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="particleFloat2" attributeName="cy" values="220;200;220;240;220" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="particleFloat3" attributeName="cx" values="150;170;150;130;150" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
-    <animate id="particleFloat4" attributeName="cx" values="1050;1070;1050;1030;1050" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <!-- Filter for blur effect -->
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
   </defs>
   
   <!-- Background -->
@@ -63,47 +50,47 @@
   <rect width="1200" height="300" fill="url(#grid)"/>
   
   <!-- Animated background waves -->
-  <path fill="url(#pulseGradient)" opacity="0.15">
-    <animate href="#waveAnim1" />
+  <path id="wave1" fill="url(#pulseGradient)" opacity="0.15" d="M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z">
+    <animate attributeName="d" values="M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,180 600,150 T1200,150 L1200,300 L0,300 Z; M0,150 Q300,100 600,150 T1200,150 L1200,300 L0,300 Z" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
   </path>
-  <path fill="url(#pulseGradient)" opacity="0.1">
-    <animate href="#waveAnim2" />
+  <path id="wave2" fill="url(#pulseGradient)" opacity="0.1" d="M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z">
+    <animate attributeName="d" values="M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,180 600,200 T1200,200 L1200,300 L0,300 Z; M0,200 Q300,250 600,200 T1200,200 L1200,300 L0,300 Z" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
   </path>
   
   <!-- Floating orbs with glow -->
   <circle cx="200" cy="150" r="80" fill="url(#glowGradient)" filter="url(#blur)">
-    <animate href="#floatAnim1" />
-    <animate href="#floatAnim2" />
+    <animate attributeName="cy" values="150;130;150;170;150" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="200;220;200;180;200" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
   </circle>
   <circle cx="1000" cy="150" r="100" fill="url(#glowGradient)" filter="url(#blur)">
-    <animate href="#floatAnim3" />
-    <animate href="#floatAnim4" />
+    <animate attributeName="cy" values="150;160;150;140;150" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="1000;1020;1000;980;1000" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
   </circle>
   <circle cx="600" cy="150" r="30" fill="url(#glowGradient)">
-    <animate href="#pulseAnim" />
+    <animate attributeName="r" values="30;50;30" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
   </circle>
   <circle cx="600" cy="150" r="20" fill="url(#glowGradient)">
-    <animate href="#pulseAnim2" />
+    <animate attributeName="r" values="20;40;20" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1"/>
   </circle>
   
   <!-- Rotating accent ring -->
   <g transform="translate(600,150)">
     <circle cx="0" cy="0" r="120" fill="none" stroke="url(#pulseGradient)" stroke-width="1" stroke-dasharray="10,20" opacity="0.3">
-      <animate href="#rotateAnim" />
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="30s" repeatCount="indefinite"/>
     </circle>
     <circle cx="0" cy="0" r="160" fill="none" stroke="url(#pulseGradient)" stroke-width="0.5" stroke-dasharray="5,15" opacity="0.2">
-      <animate attributeName="transform" values="rotate(0);rotate(-360)" dur="40s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;-360" dur="40s" repeatCount="indefinite"/>
     </circle>
   </g>
   
   <!-- Floating particles -->
   <circle cx="150" cy="80" r="3" fill="#58a6ff" opacity="0.6">
-    <animate href="#particleFloat1" />
-    <animate href="#particleFloat3" />
+    <animate attributeName="cy" values="80;60;80;100;80" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="150;170;150;130;150" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
   </circle>
   <circle cx="1050" cy="220" r="2" fill="#a371f7" opacity="0.5">
-    <animate href="#particleFloat2" />
-    <animate href="#particleFloat4" />
+    <animate attributeName="cy" values="220;200;220;240;220" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
+    <animate attributeName="cx" values="1050;1070;1050;1030;1050" dur="13s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
   </circle>
   <circle cx="300" cy="60" r="2" fill="#f78166" opacity="0.4">
     <animate attributeName="cy" values="60;40;60;80;60" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1"/>
@@ -170,9 +157,4 @@
       <animate attributeName="opacity" values="0.3;0.8;0.3" dur="2s" repeatCount="indefinite"/>
     </circle>
   </g>
-  
-  <!-- Filter definitions (placed at end for reference) -->
-  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="40"/>
-  </filter>
 </svg>
